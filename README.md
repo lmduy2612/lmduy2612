@@ -43,7 +43,6 @@ I am an **Agentic Workflow Architect & Multi-Agent Coding Orchestrator** (active
 | :--- | :--- | :--- | :---: |
 | **[JobNexus AI (`jobnexus.io.vn`)](https://jobnexus.io.vn)** | Flagship multi-industry AI recruitment & anti-ghost-job platform built by a **14-Subagent Squad** (**278+ PRs**, **15,600+ active jobs across 23+ boards**) | Next.js 15, React 19, NestJS 11, PostgreSQL 16, Qdrant 768-dim, Playwright Stealth | 🟢 **[Live Web ↗](https://jobnexus.io.vn)** |
 | **[HireDemand (`hiredemand.io.vn`)](https://hiredemand.io.vn)** | Recruitment market & compensation demand intelligence platform tracking skill velocity and hiring heatmaps | React, Vite Dashboard, Node Analytics API, PostgreSQL 16, Redis | 🟢 **[Live Web ↗](https://hiredemand.io.vn)** |
-| **[SanDeal / DealNexus (`san-deal.io.vn`)](https://san-deal.io.vn)** | Automated e-commerce deal harvester & affiliate intelligence platform tracking flash sales and price drops | Python FastAPI, Reactive Vite Storefront, Automated Harvester Bots | 🟢 **[Live Web ↗](https://san-deal.io.vn)** |
 | **[Git Mechanic & Bounty Fleet](https://github.com/lmduy2612)** | Autonomous brownfield bug resolver & self-healing TDD agent fleet (**51+ verified external PRs merged**) | Rust (Stellar Soroban), TypeScript, Python, AST Graph Ingestion, Pytest/Playwright | 🟢 **51+ Merged PRs** |
 | **[Interactive Portfolio (`lmduy2612.github.io`)](https://lmduy2612.github.io)** | Personal Portfolio & Interactive Agent Fleet Command Center Simulator | HTML5, Tailwind CSS, Neural Mesh Canvas, Terminal Engine | 🟢 **[Live Web ↗](https://lmduy2612.github.io)** |
 
@@ -114,7 +113,7 @@ I am an **Agentic Workflow Architect & Multi-Agent Coding Orchestrator** (active
 
 | 🤖 Total Agent PRs | 🎯 External Bounties | 🟢 CI & E2E Pass Rate | 🛡️ Quality Governance | 🌐 Ecosystems Built / Impacted |
 | :---: | :---: | :---: | :---: | :---: |
-| **330+ Shipped** | **51+ Merged PRs** | **100% Green CI** | **5-Layer Zero-Mock Gate** | **4 Live Platforms + 12+ OSS Repos** |
+| **330+ Shipped** | **51+ Merged PRs** | **100% Green CI** | **5-Layer Zero-Mock Gate** | **3 Live Platforms + 12+ OSS Repos** |
 
 </div>
 
@@ -203,7 +202,7 @@ If my open-source solutions, agentic workflows, or platforms saved your team hou
 ## 🤝 Let's Orchestrate Autonomous Systems Together!
 
 - 🌐 **Interactive Agent Portfolio**: [https://lmduy2612.github.io](https://lmduy2612.github.io)
-- 🚀 **Flagship Platform**: [https://jobnexus.io.vn](https://jobnexus.io.vn) • [https://hiredemand.io.vn](https://hiredemand.io.vn) • [https://san-deal.io.vn](https://san-deal.io.vn)
+- 🚀 **Flagship Platform**: [https://jobnexus.io.vn](https://jobnexus.io.vn) • [https://hiredemand.io.vn](https://hiredemand.io.vn)
 - 📫 **Email**: `lmduy2612@gmail.com`
 - 🟡 **Binance Pay ID**: `524179009`
 
