@@ -5,7 +5,8 @@
 **Freelance Senior Software Engineer · AI-Native Systems**  
 Hybrid RAG · LLM Pipelines · Distributed Backends · Production Quality Engineering
 
-[![Status][badge-status]][email]
+[![Available][badge-status]][email]
+[![Rate][badge-rate]][email]
 [![Portfolio][badge-portfolio]][portfolio]
 [![Email][badge-email]][email]
 
@@ -15,14 +16,13 @@ Live Systems: [JobNexus AI][jobnexus] · [HireDemand Analytics][hiredemand]
 
 ---
 
-## Freelance Services & Engineering Focus
+## Freelance Services
 
-I partner with startups and engineering teams worldwide (remote from Vietnam, active on GitHub since 2017) to architect and ship production AI-Native software end-to-end:
+I partner with startups and engineering teams worldwide (`20 hrs/week`, remote with EU business-hour overlap from Vietnam, UTC+7) to ship reliable AI-Native and full-stack software — with hands-on domain experience in recruitment & labor-market tech:
 
-- **AI-Native Systems & Hybrid RAG**: Dense 768-dim vector search (`Qdrant`) + `BM25` Reciprocal Rank Fusion (`RRF`), multiplexed SSE LLM streaming, deterministic MCP tool calling, structured extraction, and prompt-injection guardrails.
-- **Backend & Distributed Architecture**: High-reliability APIs, two-phase ACID ledgers (`Reserve / Settle / Refund`), differential ETL pipelines, 64-bit SimHash deduplication, and cost-aware multi-model LLM routing.
-- **Full-Stack Product Engineering**: Production web applications with WCAG AA accessibility, Core Web Vitals optimization, and disciplined design systems.
-- **Verification & Zero-Downtime Delivery**: Test-driven development, AST impact analysis, zero-mock contract tests, 3-viewport Playwright E2E gates, and Blue-Green rollouts.
+- **AI & Hybrid RAG MVPs (for Startups)**: End-to-end retrieval and copilot products built with dense 768-dim vector search (`Qdrant`) + `BM25` Reciprocal Rank Fusion (`RRF`), multiplexed SSE streaming, deterministic `MCP` tool calling, structured extraction, and prompt-injection guardrails.
+- **LLM Cost & Pipeline Optimization (for Engineering Teams)**: Sub-ms regex pre-filtering, 64-bit `SimHash` deduplication (`Hamming <= 3`), dual-lane LLM routing (isolating interactive chat from batched extraction), and Two-Phase ACID credit ledgers (`Reserve / Settle / Refund`).
+- **Full-Stack NestJS & Next.js Delivery (Recruitment & SaaS Products)**: Production web apps and differential ETL pipelines (`Next.js 15`, `React 19`, `NestJS 11`, `PostgreSQL 16`, `Redis 7`, `Python 3.11`), backed by recruitment-tech domain experience, WCAG AA accessibility, AST impact analysis, zero-mock contract tests, 3-viewport Playwright E2E gates, and Blue-Green rollouts.
 
 ---
 
@@ -33,6 +33,9 @@ I partner with startups and engineering teams worldwide (remote from Vietnam, ac
 | **[JobNexus AI][jobnexus]** | Multi-industry career intelligence & AI copilot indexing **25,000+ active listings** across **23+ sources**; Hybrid RAG (`768d` + `BM25` RRF), 64-bit SimHash deduplication, Ghost Job scoring, and Two-Phase ACID ledger. | `Next.js 15`, `React 19`, `NestJS 11`, `PostgreSQL 16`, `Qdrant`, `Redis 7`, `Python 3.11` | [Live][jobnexus] |
 | **[HireDemand Analytics][hiredemand]** | B2B labor market demand & compensation intelligence platform with automated 6-hour Python ETL pipelines, RBAC analytics API, and Redis-cached reporting. | `React 19`, `Vite`, `Node.js`, `Python 3.11`, `PostgreSQL 16`, `Redis 7` | [Live][hiredemand] |
 | **LLM Routing & Engineering Automation** | Cost-aware multi-model gateway separating real-time SSE chat from batched extraction, paired with AST-guided impact verification and pre-merge quality gates. | `TypeScript`, `Python`, `Tree-sitter AST`, `Playwright`, `Docker` | Private |
+
+[![JobNexus AI — Live Production Interface](./assets/jobnexus-preview.webp)][jobnexus]  
+*JobNexus AI ([jobnexus.io.vn][jobnexus]) — Multi-source recruitment intelligence & AI copilot.*
 
 ---
 
@@ -75,21 +78,23 @@ Hybrid RRF (768d + BM25) + MCP Tools ─▶ Multiplexed SSE Copilot
 
 ---
 
-## Hire Me / Freelance Inquiries
+## Hire Me / Engagement Terms
 
-Available for remote freelance, contract, and technical advisory engagements worldwide.
-
-- **Email**: [lmduy2612@gmail.com][email] · Vietnam (Remote-ready)
+- **Availability**: `20 hrs/week` (Remote · EU business-hour overlap, UTC+7)
+- **Starting Rate**: `From $15/hr` (hourly or fixed-scope milestones)
+- **Domain Experience**: Recruitment & Labor Market Tech · AI-Native Systems
+- **Email**: [lmduy2612@gmail.com][email]
 - **Portfolio**: [lmduy2612.github.io][portfolio]
 - **Live Platforms**: [jobnexus.io.vn][jobnexus] · [hiredemand.io.vn][hiredemand]
 
-[badge-status]: https://img.shields.io/badge/Available-Freelance%20%26%20Contract-10B981?style=flat-square
-[badge-portfolio]: https://img.shields.io/badge/Portfolio-lmduy2612.github.io-4F46E5?style=flat-square
+[badge-status]: https://img.shields.io/badge/Available-20%20hrs%2Fwk%20%C2%B7%20EU%20Hours-10B981?style=flat-square
+[badge-rate]: https://img.shields.io/badge/Rate-From%20%2415%2Fhr-4F46E5?style=flat-square
+[badge-portfolio]: https://img.shields.io/badge/Portfolio-lmduy2612.github.io-1E293B?style=flat-square
 [badge-email]: https://img.shields.io/badge/Email-lmduy2612%40gmail.com-334155?style=flat-square
 [portfolio]: https://lmduy2612.github.io
 [jobnexus]: https://jobnexus.io.vn
 [hiredemand]: https://hiredemand.io.vn
-[email]: mailto:lmduy2612@gmail.com
+[email]: mailto:lmduy2612@gmail.com?subject=Freelance%20Project%20Inquiry
 [heliobond]: https://github.com/Heliobond/frontend
 [pr-776]: https://github.com/Heliobond/frontend/pull/776
 [pr-766]: https://github.com/Heliobond/frontend/pull/766
