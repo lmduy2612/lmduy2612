@@ -2,26 +2,27 @@
 
 # Duy Luong
 
-**Senior Software Engineer · AI-Native Systems**  
+**Freelance Senior Software Engineer · AI-Native Systems**  
 Hybrid RAG · LLM Pipelines · Distributed Backends · Production Quality Engineering
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-lmduy2612.github.io-4F46E5?style=flat-square)](https://lmduy2612.github.io)
-[![JobNexus AI](https://img.shields.io/badge/Production-jobnexus.io.vn-1E293B?style=flat-square)](https://jobnexus.io.vn)
-[![HireDemand](https://img.shields.io/badge/Analytics-hiredemand.io.vn-1E293B?style=flat-square)](https://hiredemand.io.vn)
-[![Email](https://img.shields.io/badge/Email-lmduy2612%40gmail.com-334155?style=flat-square)](mailto:lmduy2612@gmail.com)
+[![Status][badge-status]][email]
+[![Portfolio][badge-portfolio]][portfolio]
+[![Email][badge-email]][email]
+
+Live Systems: [JobNexus AI][jobnexus] · [HireDemand Analytics][hiredemand]
 
 </div>
 
 ---
 
-## Engineering Focus
+## Freelance Services & Engineering Focus
 
-Building production AI-Native software systems end-to-end—combining deterministic backend engineering, retrieval-augmented generation, and automated quality gates (active on GitHub since 2017).
+I partner with startups and engineering teams worldwide (remote from Vietnam, active on GitHub since 2017) to architect and ship production AI-Native software end-to-end:
 
 - **AI-Native Systems & Hybrid RAG**: Dense 768-dim vector search (`Qdrant`) + `BM25` Reciprocal Rank Fusion (`RRF`), multiplexed SSE LLM streaming, deterministic MCP tool calling, structured extraction, and prompt-injection guardrails.
-- **Backend & Distributed Architecture**: `NestJS 11`, `Node.js`, `Python 3.11`, `PostgreSQL 16`, `Redis 7` — two-phase ACID ledgers (`Reserve / Settle / Refund`), differential ETL pipelines, 64-bit SimHash deduplication, and cost-aware multi-model LLM routing.
-- **Full-Stack Product Engineering**: `Next.js 15`, `React 19`, `TypeScript`, `Tailwind CSS` — WCAG AA accessibility, Core Web Vitals optimization, and disciplined design systems.
-- **Verification & Delivery**: Test-driven development, AST impact analysis, zero-mock contract tests, 3-viewport Playwright E2E gates, and zero-downtime Blue-Green rollouts.
+- **Backend & Distributed Architecture**: High-reliability APIs, two-phase ACID ledgers (`Reserve / Settle / Refund`), differential ETL pipelines, 64-bit SimHash deduplication, and cost-aware multi-model LLM routing.
+- **Full-Stack Product Engineering**: Production web applications with WCAG AA accessibility, Core Web Vitals optimization, and disciplined design systems.
+- **Verification & Zero-Downtime Delivery**: Test-driven development, AST impact analysis, zero-mock contract tests, 3-viewport Playwright E2E gates, and Blue-Green rollouts.
 
 ---
 
@@ -29,8 +30,8 @@ Building production AI-Native software systems end-to-end—combining determinis
 
 | System | Scope & Architecture | Core Stack | Live |
 | :--- | :--- | :--- | :---: |
-| **[JobNexus AI](https://jobnexus.io.vn)** | Multi-industry career intelligence & AI copilot indexing **25,000+ active listings** across **23+ sources**; Hybrid RAG (`768d` + `BM25` RRF), 64-bit SimHash deduplication, Ghost Job scoring, and Two-Phase ACID ledger. | `Next.js 15`, `React 19`, `NestJS 11`, `PostgreSQL 16`, `Qdrant`, `Redis 7`, `Python 3.11` | [jobnexus.io.vn](https://jobnexus.io.vn) |
-| **[HireDemand Analytics](https://hiredemand.io.vn)** | B2B labor market demand & compensation intelligence platform with automated 6-hour Python ETL pipelines, RBAC analytics API, and Redis-cached reporting. | `React 19`, `Vite`, `Node.js`, `Python 3.11`, `PostgreSQL 16`, `Redis 7` | [hiredemand.io.vn](https://hiredemand.io.vn) |
+| **[JobNexus AI][jobnexus]** | Multi-industry career intelligence & AI copilot indexing **25,000+ active listings** across **23+ sources**; Hybrid RAG (`768d` + `BM25` RRF), 64-bit SimHash deduplication, Ghost Job scoring, and Two-Phase ACID ledger. | `Next.js 15`, `React 19`, `NestJS 11`, `PostgreSQL 16`, `Qdrant`, `Redis 7`, `Python 3.11` | [Live][jobnexus] |
+| **[HireDemand Analytics][hiredemand]** | B2B labor market demand & compensation intelligence platform with automated 6-hour Python ETL pipelines, RBAC analytics API, and Redis-cached reporting. | `React 19`, `Vite`, `Node.js`, `Python 3.11`, `PostgreSQL 16`, `Redis 7` | [Live][hiredemand] |
 | **LLM Routing & Engineering Automation** | Cost-aware multi-model gateway separating real-time SSE chat from batched extraction, paired with AST-guided impact verification and pre-merge quality gates. | `TypeScript`, `Python`, `Tree-sitter AST`, `Playwright`, `Docker` | Private |
 
 ---
@@ -38,13 +39,13 @@ Building production AI-Native software systems end-to-end—combining determinis
 ## AI-Native Pipeline Architecture
 
 ```text
-Multi-Source Ingest ─▶ Regex Pre-Filter (<1ms) ─▶ 64-bit SimHash Dedup (Hamming <= 3)
-                                                               │
-                                                               ▼
-Multiplexed SSE Copilot ◀─ Hybrid RRF (768d Vector + BM25) + MCP Tools ◀─ Batched LLM Extraction
-                                                               │
-                                                               ▼
-                                                   PostgreSQL 16 + Qdrant
+Multi-Source Ingest ─▶ Regex (<1ms) ─▶ 64-bit SimHash (Hamming <= 3)
+                                                     │
+                                                     ▼
+PostgreSQL 16 + Qdrant ◀───── Batched LLM Extraction ┘
+          │
+          ▼
+Hybrid RRF (768d + BM25) + MCP Tools ─▶ Multiplexed SSE Copilot
 ```
 
 ---
@@ -62,20 +63,36 @@ Multiplexed SSE Copilot ◀─ Hybrid RRF (768d Vector + BM25) + MCP Tools ◀�
 
 ## Selected Open-Source Contributions
 
-**50+ merged external PRs** across TypeScript, Rust, and Go repositories since 2017. Highlights from [`Heliobond/frontend`](https://github.com/Heliobond/frontend):
+**50+ merged external PRs** across TypeScript, Rust, and Go repositories since 2017. Highlights from [`Heliobond/frontend`][heliobond]:
 
 | PR | Problem | Engineering Fix |
 | :--- | :--- | :--- |
-| [#776](https://github.com/Heliobond/frontend/pull/776) | CSP nonce regex rejected valid Base64 tokens & accessibility failures | Updated nonce validation to support full Base64 character set (`+`, `/`, `=`) with minimal lockfile diff |
-| [#766](https://github.com/Heliobond/frontend/pull/766) | Hard-coded `allowHttp: false` broke local/plain-HTTP RPC flows | Added dynamic `allowHttpFor(RPC_URL)` evaluation and network passphrase resolution |
-| [#769](https://github.com/Heliobond/frontend/pull/769) | Port collisions across parallel E2E production test runs | Enforced dynamic port allocation and disabled `reuseExistingServer` in Playwright config |
-| [#768](https://github.com/Heliobond/frontend/pull/768) | Mobile Cumulative Layout Shift (CLS) in hero section | Rendered static SVG during SSR and reserved explicit container dimensions |
-| [#779](https://github.com/Heliobond/frontend/pull/779) | Divergent Soroban contract ABI call assertions in test suite | Pinned contract-spec fixtures and validated every `Contract.call` against ABI |
+| [#776][pr-776] | CSP nonce regex rejected valid Base64 tokens & accessibility failures | Updated nonce validation to support full Base64 character set (`+`, `/`, `=`) with minimal lockfile diff |
+| [#766][pr-766] | Hard-coded `allowHttp: false` broke local/plain-HTTP RPC flows | Added dynamic `allowHttpFor(RPC_URL)` evaluation and network passphrase resolution |
+| [#769][pr-769] | Port collisions across parallel E2E production test runs | Enforced dynamic port allocation and disabled `reuseExistingServer` in Playwright config |
+| [#768][pr-768] | Mobile Cumulative Layout Shift (CLS) in hero section | Rendered static SVG during SSR and reserved explicit container dimensions |
+| [#779][pr-779] | Divergent Soroban contract ABI call assertions in test suite | Pinned contract-spec fixtures and validated every `Contract.call` against ABI |
 
 ---
 
-## Connect
+## Hire Me / Freelance Inquiries
 
-- **Portfolio**: [lmduy2612.github.io](https://lmduy2612.github.io)
-- **Production Platforms**: [jobnexus.io.vn](https://jobnexus.io.vn) · [hiredemand.io.vn](https://hiredemand.io.vn)
-- **Email**: `lmduy2612@gmail.com` · Vietnam (Remote-ready)
+Available for remote freelance, contract, and technical advisory engagements worldwide.
+
+- **Email**: [lmduy2612@gmail.com][email] · Vietnam (Remote-ready)
+- **Portfolio**: [lmduy2612.github.io][portfolio]
+- **Live Platforms**: [jobnexus.io.vn][jobnexus] · [hiredemand.io.vn][hiredemand]
+
+[badge-status]: https://img.shields.io/badge/Available-Freelance%20%26%20Contract-10B981?style=flat-square
+[badge-portfolio]: https://img.shields.io/badge/Portfolio-lmduy2612.github.io-4F46E5?style=flat-square
+[badge-email]: https://img.shields.io/badge/Email-lmduy2612%40gmail.com-334155?style=flat-square
+[portfolio]: https://lmduy2612.github.io
+[jobnexus]: https://jobnexus.io.vn
+[hiredemand]: https://hiredemand.io.vn
+[email]: mailto:lmduy2612@gmail.com
+[heliobond]: https://github.com/Heliobond/frontend
+[pr-776]: https://github.com/Heliobond/frontend/pull/776
+[pr-766]: https://github.com/Heliobond/frontend/pull/766
+[pr-769]: https://github.com/Heliobond/frontend/pull/769
+[pr-768]: https://github.com/Heliobond/frontend/pull/768
+[pr-779]: https://github.com/Heliobond/frontend/pull/779
